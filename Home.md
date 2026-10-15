@@ -1,2 +1,1 @@
-Welcome to the Paisa-Tracker- by
-      *Nirmansh Gupta* 
+***Welcome to the Paisa-Tracker***  
